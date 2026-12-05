@@ -1,15 +1,13 @@
 # CurrentTide-site
 
-Public host for the CurrentTide Play-listing privacy policy.
-Free GitHub Pages site (the main `CurrentTide` repo is private, which the free plan won't publish Pages from).
+**The privacy policy has moved.** It is published by a Cloudflare Worker at
+https://currenttide.app/privacy, and that is the address the Play Store
+listing links to.
 
-- Live URL (use this in Play Console): https://bluechrisgit.github.io/CurrentTide-site/
-- `index.html` is a copy of `docs/index.html` from the private `CurrentTide` repo, which is rendered from `PRIVACY.md` by `./build_privacy_page.py`.
+This repository used to be the GitHub Pages copy of the same document. It is
+now a pointer to the canonical one, so there is a single policy rather than
+two copies that can drift apart.
 
-To update after a policy change:
-```
-cd ../CurrentTide
-./build_privacy_page.py
-cp docs/index.html ../CurrentTide-site/index.html
-```
-then commit + push here.
+The policy's source is `PRIVACY.md` in the private `CurrentTide` repo. To
+change it, edit that file and run `./build_privacy_page.py` there, then
+`tools/deploy_site.sh` to publish.
